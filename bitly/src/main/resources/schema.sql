@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS url_mapping (
+    code VARCHAR(32) PRIMARY KEY,
+    long_url VARCHAR(2048) NOT NULL,
+    created_at TIMESTAMP WITH TIME ZONE NOT NULL,
+    expires_at TIMESTAMP WITH TIME ZONE
+);
